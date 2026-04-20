@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/financial-period-chooser/static/css/main.e6c13ad2.css",
+    "main.js": "/financial-period-chooser/static/js/main.fdcc018d.js",
+    "index.html": "/financial-period-chooser/index.html",
+    "main.e6c13ad2.css.map": "/financial-period-chooser/static/css/main.e6c13ad2.css.map",
+    "main.fdcc018d.js.map": "/financial-period-chooser/static/js/main.fdcc018d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.fdcc018d.js"
+  ]
+}
